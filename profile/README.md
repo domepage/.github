@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/domepage/releases/blob/main/assets/branding/Domepage_dark_theme.jpg?raw=true">
     <source media="(prefers-color-scheme: light)" srcset="https://github.com/domepage/releases/blob/main/assets/branding/Domepage_light_theme.jpg?raw=true">
-    <img alt="Domepage" src="https://github.com/domepage/releases/blob/main/assets/branding/Domepage_light_theme.jpg?raw=true" width="120">
+    <img alt="Domepage" src="https://github.com/domepage/releases/blob/main/assets/branding/Domepage_light_theme.jpg?raw=true" width="600">
   </picture>
 </p>
 
